@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <script src="quiz1.js"></script>
+</html>
+<head>
+    <title>QUIZ 1</title>
+</head>
+<body>
+    <h1>FIRST QUESTION</h1>
+    <p>Who is dis beautibeauti in da image?</p>
+    <img src="files/img1.png" height="600" width="480">
+    <br>
+
+    <select name="answers" id="quiz1" multiple onchange="validateAnswer(this.value);">
+        <option value="q1o1">its Ngengengggggggggggggggggggg</option>
+        <option value="q1o2">its da lobbb of huimiu's lifeeeee</option>
+        <option value="q1o3">its huimi's favorite CARRRRRR ENGINEEEEE</option>
+        <option value="q1o4">its all of de above</option>
+    </select>
+    <br><br>
+    <button id="submitBtn" onclick="submitAnswer()" disabled>Submit</button>
+    <button id="nextBtn" onclick="goToNext()" style="display:none; margin-left:10px;">Next</button>
+</body>
